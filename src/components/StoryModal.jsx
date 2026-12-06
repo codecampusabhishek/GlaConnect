@@ -74,7 +74,6 @@ export default function StoryModal({
           style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
         />
 
-        {/* Progress Bars */}
         <div
           style={{
             position: 'absolute',
@@ -110,7 +109,6 @@ export default function StoryModal({
           ))}
         </div>
 
-        {/* Author Header */}
         <div
           style={{
             position: 'absolute',
@@ -144,7 +142,6 @@ export default function StoryModal({
           </button>
         </div>
 
-        {/* Prev / Next Navigation Buttons */}
         {activeIndex > 0 && (
           <button
             type="button"
@@ -190,7 +187,6 @@ export default function StoryModal({
           </button>
         )}
 
-        {/* Bottom Caption & Reply */}
         <div
           style={{
             position: 'absolute',

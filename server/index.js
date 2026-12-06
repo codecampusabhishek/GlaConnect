@@ -24,14 +24,12 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 const PORT = Number(process.env.PORT || 4000);
 
-// Load server/.env explicitly when started from project root
 import dotenv from 'dotenv';
 dotenv.config({ path: path.join(__dirname, '.env') });
 
 app.use(cors());
 app.use(express.json({ limit: '10mb' }));
 
-// In-memory OTP store: email -> { otpHash, expiresAt, lastSentAt, attempts, pendingProfile }
 const pendingOtps = new Map();
 const OTP_TTL_MS = 5 * 60 * 1000;
 const OTP_COOLDOWN_MS = 30 * 1000;
@@ -88,7 +86,6 @@ function formatBootstrapForUser(db, userId) {
     commentsCount: r.commentsCount,
   }));
 
-  // Build per-peer chat threads for current user
   const threadMap = new Map();
   for (const m of db.messages) {
     if (m.fromUserId !== userId && m.toUserId !== userId) continue;
@@ -228,7 +225,6 @@ app.post('/api/auth/request-otp', async (req, res) => {
       });
     }
 
-    // Explicit dev fallback only if ALLOW_DEV_OTP_FALLBACK=true in server/.env
     console.log(`[GlaConnect DEV OTP] ${cleanEmail} -> ${otp}`);
     return res.json({
       ok: true,
@@ -577,7 +573,6 @@ app.post('/api/clubs/:id/follow', requireAuth, async (req, res) => {
   return res.json({ followedClubIds });
 });
 
-// Serve built production frontend when running `npm start`
 const distDir = path.join(__dirname, '..', 'dist');
 app.use(express.static(distDir));
 app.get(/^(?!\/api).*/, (req, res, next) => {

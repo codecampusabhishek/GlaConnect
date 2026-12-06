@@ -28,7 +28,6 @@ export default function MessagesView({
 
   return (
     <div className="messages-shell">
-      {/* Left Threads List */}
       <div className="chat-list-pane">
         <div className="chat-list-header">
           <span>{currentUser.username}</span>
@@ -122,7 +121,6 @@ export default function MessagesView({
         </div>
       </div>
 
-      {/* Right Active Chat */}
       <div className="chat-window">
         <div className="chat-list-header" style={{ padding: '12px 18px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>

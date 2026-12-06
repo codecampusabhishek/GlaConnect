@@ -61,7 +61,6 @@ export default function FeedView({
   return (
     <div className="home-layout">
       <div className="feed-column">
-        {/* Stories Bar */}
         <div className="stories-bar">
           <button
             type="button"
@@ -113,7 +112,6 @@ export default function FeedView({
           })}
         </div>
 
-        {/* Feed Posts */}
         <div className="feed-list">
           {posts.map((post) => {
             const author = getUser(post.userId);
@@ -282,7 +280,6 @@ export default function FeedView({
         </div>
       </div>
 
-      {/* Right Rail */}
       <aside className="right-rail">
         <div className="rail-user-row">
           <button
@@ -315,7 +312,6 @@ export default function FeedView({
           </button>
         </div>
 
-        {/* Upcoming GLA Events Widget */}
         <div className="campus-widget">
           <div className="campus-widget-title">
             <span style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
@@ -354,7 +350,6 @@ export default function FeedView({
           ))}
         </div>
 
-        {/* Suggested GLA Peers & Clubs */}
         <div className="rail-section-head">
           <span>Suggested for you at GLA</span>
           <button

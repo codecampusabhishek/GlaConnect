@@ -13,7 +13,7 @@ export default function ProfileView({
   onUpdateProfile,
   onStartMessage,
 }) {
-  const [tab, setTab] = useState('posts'); // 'posts' | 'saved' | 'tagged'
+  const [tab, setTab] = useState('posts');
   const [editing, setEditing] = useState(false);
 
   const [fullName, setFullName] = useState(profileUser.fullName);
@@ -176,7 +176,6 @@ export default function ProfileView({
         </div>
       </div>
 
-      {/* Tabs */}
       <div className="profile-tabs">
         <button
           type="button"
@@ -233,7 +232,6 @@ export default function ProfileView({
         </div>
       )}
 
-      {/* Edit Profile Modal */}
       {editing && (
         <div className="modal-backdrop" onClick={() => setEditing(false)}>
           <div className="modal-card" onClick={(e) => e.stopPropagation()}>

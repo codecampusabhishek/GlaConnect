@@ -20,7 +20,6 @@ export default function App() {
   const [bootstrapping, setBootstrapping] = useState(() => Boolean(getToken()));
   const [data, setData] = useState(null);
 
-  // Navigation & Modal states
   const [activeView, setActiveView] = useState('home');
   const [hubInitialSection, setHubInitialSection] = useState('events');
   const [profileUserId, setProfileUserId] = useState(null);
@@ -147,7 +146,6 @@ export default function App() {
         ),
       }));
     } catch {
-      // Keep UI responsive
     }
   };
 
@@ -167,7 +165,6 @@ export default function App() {
         ),
       }));
     } catch {
-      // Ignore error
     }
   };
 
@@ -184,7 +181,6 @@ export default function App() {
         ),
       }));
     } catch {
-      // Ignore error
     }
   };
 
@@ -210,7 +206,6 @@ export default function App() {
         ),
       }));
     } catch {
-      // Ignore
     }
   };
 
@@ -230,7 +225,6 @@ export default function App() {
         ),
       }));
     } catch {
-      // Ignore
     }
   };
 
@@ -251,7 +245,6 @@ export default function App() {
       setData((d) => ({ ...d, posts: [created, ...d.posts] }));
       setActiveView('home');
     } catch {
-      // Ignore
     }
   };
 
@@ -263,7 +256,6 @@ export default function App() {
       });
       setData((d) => ({ ...d, stories: [created, ...d.stories] }));
     } catch {
-      // Ignore
     }
   };
 
@@ -285,7 +277,6 @@ export default function App() {
         return { ...d, chats: nextChats };
       });
     } catch {
-      // Ignore
     }
   };
 
@@ -317,7 +308,6 @@ export default function App() {
         users: d.users.map((u) => (u.id === updatedUser.id ? updatedUser : u)),
       }));
     } catch {
-      // Ignore
     }
   };
 
@@ -333,7 +323,6 @@ export default function App() {
       });
       setData((d) => ({ ...d, interestedEventIds: res.interestedEventIds }));
     } catch {
-      // Ignore
     }
   };
 
@@ -344,7 +333,6 @@ export default function App() {
       });
       setData((d) => ({ ...d, followedClubIds: res.followedClubIds }));
     } catch {
-      // Ignore
     }
   };
 

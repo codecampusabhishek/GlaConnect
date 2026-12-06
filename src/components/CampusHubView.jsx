@@ -24,7 +24,7 @@ export default function CampusHubView({
   onToggleEventInterest,
   onToggleClubFollow,
 }) {
-  const [section, setSection] = useState(initialSection); // 'events' | 'clubs' | 'notices' | 'guide'
+  const [section, setSection] = useState(initialSection);
   const [categoryFilter, setCategoryFilter] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -69,7 +69,6 @@ export default function CampusHubView({
 
   return (
     <div className="page-container">
-      {/* Header */}
       <div
         style={{
           display: 'flex',
@@ -91,7 +90,6 @@ export default function CampusHubView({
         </div>
       </div>
 
-      {/* Main Hub Section Switcher */}
       <div className="hub-tabs">
         <button
           type="button"
@@ -127,7 +125,6 @@ export default function CampusHubView({
         </button>
       </div>
 
-      {/* Search & Category Filter */}
       {section !== 'guide' && (
         <div style={{ display: 'grid', gap: 12, marginBottom: 20 }}>
           <div
@@ -175,7 +172,6 @@ export default function CampusHubView({
         </div>
       )}
 
-      {/* EVENTS SECTION */}
       {section === 'events' && (
         <div className="cards-grid-2">
           {filteredEvents.map((ev) => {
@@ -261,7 +257,6 @@ export default function CampusHubView({
         </div>
       )}
 
-      {/* CLUBS SECTION */}
       {section === 'clubs' && (
         <div className="cards-grid-2">
           {filteredClubs.map((club) => {
@@ -322,7 +317,6 @@ export default function CampusHubView({
         </div>
       )}
 
-      {/* NOTICES SECTION */}
       {section === 'notices' && (
         <div style={{ display: 'grid', gap: 12 }}>
           {filteredNotices.map((notice) => (
@@ -353,7 +347,6 @@ export default function CampusHubView({
         </div>
       )}
 
-      {/* CAMPUS GUIDE SECTION */}
       {section === 'guide' && (
         <div className="cards-grid-2">
           {campusGuide.map((block) => (

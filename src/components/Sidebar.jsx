@@ -41,7 +41,6 @@ export default function Sidebar({
 
   return (
     <>
-      {/* Desktop / Tablet Sidebar */}
       <aside className="sidebar">
         <div>
           <button
@@ -150,7 +149,6 @@ export default function Sidebar({
         </div>
       </aside>
 
-      {/* Mobile Top Bar */}
       <header className="mobile-topbar">
         <button
           type="button"
@@ -212,7 +210,6 @@ export default function Sidebar({
         </div>
       </header>
 
-      {/* Mobile Bottom Nav */}
       <nav className="mobile-bottombar">
         <button type="button" onClick={() => onSelectView('home')} aria-label="Home">
           <Home size={24} strokeWidth={activeView === 'home' ? 2.5 : 1.9} />

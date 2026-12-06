@@ -19,11 +19,10 @@ import {
 import { apiRequest } from '../utils/api';
 
 export default function AuthScreen({ onAuthenticated }) {
-  const [mode, setMode] = useState('login'); // 'login' | 'signup' | 'otp'
+  const [mode, setMode] = useState('login');
   const [identifier, setIdentifier] = useState('');
   const [password, setPassword] = useState('');
 
-  // Signup fields
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [username, setUsername] = useState('');
@@ -31,7 +30,6 @@ export default function AuthScreen({ onAuthenticated }) {
   const [year, setYear] = useState(GLA_YEARS[2]);
   const [signupPassword, setSignupPassword] = useState('');
 
-  // OTP & Server state
   const [enteredOtp, setEnteredOtp] = useState('');
   const [otpMessage, setOtpMessage] = useState('');
   const [loading, setLoading] = useState(false);
@@ -151,7 +149,6 @@ export default function AuthScreen({ onAuthenticated }) {
   return (
     <div className="auth-page">
       <div className="auth-grid">
-        {/* Left Campus Showcase */}
         <div className="auth-hero-pane">
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 14 }}>
             <span className="wordmark" style={{ fontSize: 52 }}>
@@ -211,7 +208,6 @@ export default function AuthScreen({ onAuthenticated }) {
           </div>
         </div>
 
-        {/* Right Auth Card */}
         <div>
           <div className="auth-card">
             <div style={{ textAlign: 'center', marginBottom: 18 }}>

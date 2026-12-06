@@ -1,8 +1,3 @@
-/**
- * Generates crisp, zero-network-dependency SVG data URIs for campus avatars,
- * Instagram-style posts, story cards, reels, and GLA University event posters.
- */
-
 function escapeXml(str = '') {
   return String(str)
     .replace(/&/g, '&amp;')

@@ -25,7 +25,7 @@ export default function CreateModal({
   onCreatePost,
   onCreateStory,
 }) {
-  const [kind, setKind] = useState(initialKind); // 'post' | 'story'
+  const [kind, setKind] = useState(initialKind);
   const [caption, setCaption] = useState('');
   const [location, setLocation] = useState(CAMPUS_LOCATIONS[0]);
   const [uploadedDataUrl, setUploadedDataUrl] = useState('');
@@ -113,7 +113,6 @@ export default function CreateModal({
             padding: 18,
           }}
         >
-          {/* Preview Column */}
           <div>
             <div
               style={{
@@ -155,7 +154,6 @@ export default function CreateModal({
             )}
           </div>
 
-          {/* Controls Column */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
             <label
               className="btn-secondary"
